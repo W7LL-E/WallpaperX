@@ -12,8 +12,9 @@ import random
 import shutil
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DAILY_DIR = os.path.join(ROOT, "daily")
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DAILY_DIR = os.path.join(REPO_ROOT, "extra", "daily")
+ROOT = REPO_ROOT
 STATE_PATH = os.path.join(DAILY_DIR, "state.json")
 TODAY_JSON = os.path.join(DAILY_DIR, "today.json")
 TODAY_JPG = os.path.join(DAILY_DIR, "today.jpg")
@@ -32,7 +33,7 @@ if state.get("last_date") == today and not force:
     print(f"Already updated for {today}, skip.")
     sys.exit(0)
 
-with open(os.path.join(ROOT, "index.json"), encoding="utf-8") as f:
+with open(os.path.join(REPO_ROOT, "index.json"), encoding="utf-8") as f:
     images = json.load(f)["images"]
 n = len(images)
 
@@ -86,7 +87,7 @@ meta = {
     "width": item.get("width"),
     "height": item.get("height"),
     "path": item["path"],
-    "wallpaper": f"{cdn}/@main/daily/today.jpg",
+    "wallpaper": f"{cdn}/@main/extra/daily/today.jpg",
     "originalUrl": f"{cdn}/@main/{item['path']}",
     "sourcePage": item.get("sourcePage", ""),
 }

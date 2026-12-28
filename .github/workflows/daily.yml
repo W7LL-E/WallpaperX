@@ -27,13 +27,13 @@ jobs:
       - name: Pick today's wallpaper
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python3 tools/daily.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+        run: python3 extra/tools/daily.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add daily/
+          git add extra/daily/
           if git diff --cached --quiet; then
             echo "No change"
           else
@@ -43,7 +43,7 @@ jobs:
 
       - name: Purge jsDelivr cache
         run: |
-          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/daily/today.jpg" || true
+          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/extra/daily/today.jpg" || true
           echo
-          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/daily/today.json" || true
+          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/extra/daily/today.json" || true
           echo
