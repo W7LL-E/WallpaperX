@@ -1,0 +1,49 @@
+name: Daily Wallpaper
+
+on:
+  schedule:
+    # 每天 UTC 22:00 = 北京时间次日 06:00
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "强制推进到下一张（忽略今天已更新）"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-wallpaper
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick today's wallpaper
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 tools/daily.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add daily/
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "daily: $(date -u +%F) wallpaper"
+            git push
+          fi
+
+      - name: Purge jsDelivr cache
+        run: |
+          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/daily/today.jpg" || true
+          echo
+          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/daily/today.json" || true
+          echo

@@ -1,3 +1,16 @@
+<!-- daily -->
+## 每日壁纸（固定链接，每天自动换图，141 张一轮不重复）
+
+```text
+https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/daily/today.jpg
+```
+
+- 国内备用节点：`gcore.jsdelivr.net` / `testingcf.jsdelivr.net` / `cdn.jsdmirror.com` 替换域名即可
+- 元数据（当天标题、原图直链、来源）：`https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/daily/today.json`
+- 机制：GitHub Actions 每天北京时间 06:00 从洗牌队列取下一张覆盖 `today.jpg` 并清理 jsDelivr 缓存；141 张用完一轮再重新洗牌，相邻两轮首尾也不重复。
+
+---
+
 # Wallpapers · NASA & SpaceX 高清壁纸集
 
 共 **141** 张高清横版壁纸，托管在 GitHub 公开仓库，通过 jsDelivr CDN 加速分发，无后端、免 API Key，链接直接丢浏览器或 `<img>` 标签即可使用。
