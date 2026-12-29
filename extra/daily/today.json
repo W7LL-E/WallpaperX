@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-28",
-  "dayIndex": 1,
+  "date": "2026-12-29",
+  "dayIndex": 2,
   "round": 1,
   "cycleSize": 141,
-  "remainingInCycle": 140,
-  "title": "蓝调回收着陆",
-  "group": "spacex",
-  "width": 2048,
-  "height": 1365,
-  "path": "spacex/15.jpg",
-  "wallpaper": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX/@main/daily/today.jpg",
-  "originalUrl": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX/@main/spacex/15.jpg",
-  "sourcePage": "https://www.flickr.com/photos/spacex/52638138537/"
+  "remainingInCycle": 139,
+  "title": "木星云层 · 朱诺号",
+  "group": "nasa",
+  "width": 1919,
+  "height": 1080,
+  "path": "nasa/50.jpg",
+  "wallpaper": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX/@main/extra/daily/today.jpg",
+  "originalUrl": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX/@main/nasa/50.jpg",
+  "sourcePage": "https://images.nasa.gov/details/PIA26350"
 }
