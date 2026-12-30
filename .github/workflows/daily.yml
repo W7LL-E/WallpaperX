@@ -51,24 +51,25 @@ jobs:
       - name: Publish to GitHub Pages (gh-pages branch)
         run: |
           git fetch origin gh-pages || true
-          rm -rf /tmp/ghp
-          git clone --no-local . /tmp/ghp
-          cd /tmp/ghp
-          if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
-            git checkout -b gh-pages origin/gh-pages
+          export GIT_INDEX_FILE="$GITHUB_WORKSPACE/.git/ghp-index"
+          rm -f "$GIT_INDEX_FILE"
+          if git rev-parse --verify -q origin/gh-pages >/dev/null; then
+            git read-tree origin/gh-pages
           else
-            git checkout --orphan gh-pages
-            git rm -rf . || true
+            git read-tree --empty
           fi
-          cp "$GITHUB_WORKSPACE/extra/daily/today.jpg" today.jpg
-          cp "$GITHUB_WORKSPACE/extra/daily/today.json" today.json
-          git remote set-url origin "https://github.com/${GITHUB_REPOSITORY}.git"
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add today.jpg today.json
-          if git diff --cached --quiet; then
-            echo "Pages content unchanged"
+          B1=$(git hash-object -w extra/daily/today.jpg)
+          B2=$(git hash-object -w extra/daily/today.json)
+          git update-index --add --cacheinfo 100644,$B1,today.jpg
+          git update-index --add --cacheinfo 100644,$B2,today.json
+          git update-index --force-remove probe.txt 2>/dev/null || true
+          TREE=$(git write-tree)
+          PARENT=$(git rev-parse -q --verify origin/gh-pages || true)
+          MSG="daily pages: $(date -u +%F)"
+          if [ -n "$PARENT" ]; then
+            COMMIT=$(echo "$MSG" | git -c user.name="github-actions[bot]" -c user.email="github-actions[bot]@users.noreply.github.com" commit-tree "$TREE" -p "$PARENT")
           else
-            git commit -m "daily pages: $(date -u +%F)"
-            git push origin gh-pages
+            COMMIT=$(echo "$MSG" | git -c user.name="github-actions[bot]" -c user.email="github-actions[bot]@users.noreply.github.com" commit-tree "$TREE")
           fi
+          git push origin "$COMMIT:refs/heads/gh-pages"
+          rm -f "$GIT_INDEX_FILE"
