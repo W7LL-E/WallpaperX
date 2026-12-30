@@ -87,7 +87,7 @@ meta = {
     "width": item.get("width"),
     "height": item.get("height"),
     "path": item["path"],
-    "wallpaper": "https://github.com/W7LL-E/WallpaperX/raw/main/extra/daily/today.jpg",
+    "wallpaper": "https://w7ll-e.github.io/WallpaperX/today.jpg",
     "originalUrl": f"{cdn}@main/{item['path']}",
     "sourcePage": item.get("sourcePage", ""),
 }

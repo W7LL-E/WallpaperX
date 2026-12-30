@@ -47,3 +47,28 @@ jobs:
           echo
           curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/extra/daily/today.json" || true
           echo
+
+      - name: Publish to GitHub Pages (gh-pages branch)
+        run: |
+          git fetch origin gh-pages || true
+          rm -rf /tmp/ghp
+          git clone --no-local . /tmp/ghp
+          cd /tmp/ghp
+          if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
+            git checkout -b gh-pages origin/gh-pages
+          else
+            git checkout --orphan gh-pages
+            git rm -rf . || true
+          fi
+          cp "$GITHUB_WORKSPACE/extra/daily/today.jpg" today.jpg
+          cp "$GITHUB_WORKSPACE/extra/daily/today.json" today.json
+          git remote set-url origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add today.jpg today.json
+          if git diff --cached --quiet; then
+            echo "Pages content unchanged"
+          else
+            git commit -m "daily pages: $(date -u +%F)"
+            git push origin gh-pages
+          fi

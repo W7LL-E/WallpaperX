@@ -2,21 +2,15 @@
 
 共 **141** 张高清横版壁纸，托管在 GitHub 公开仓库，通过 jsDelivr CDN 分发，免 API Key，直链可直接放进浏览器或 `<img>` 标签使用。
 
-## 每日壁纸（固定链接，每天自动换，141 张一轮不重复）
+## 每日壁纸（固定链接，国内直连，每天自动换，141 张一轮不重复）
 
-**链接 A：固定不变（推荐壁纸软件用，客户端缓存仅 5 分钟）**
+**固定直链（推荐，缓存仅 10 分钟，无防盗链）：**
 ```text
-https://github.com/W7LL-E/WallpaperX/raw/main/extra/daily/today.jpg
+https://w7ll-e.github.io/WallpaperX/today.jpg
 ```
 
-**链接 B：jsDelivr CDN（浏览器缓存 7 天且 `@main` 分支解析有数小时延迟，仅适合手动带新日期参数预览，不建议当固定壁纸源）**
-```text
-https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/extra/daily/today.jpg?d=20261230
-```
-
-- 国内备用节点：`gcore.jsdelivr.net` / `testingcf.jsdelivr.net` / `cdn.jsdmirror.com` 替换域名即可（同样建议带 `?d=` 参数）
-- 元数据（当天标题、原图直链、来源）：`https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/extra/daily/today.json`
-- 机制：GitHub Actions 每天北京时间约 05:37（非整点防排队）取下一张覆盖 `today.jpg` 并清理 jsDelivr 缓存；一轮 141 张内不重复。
+- 元数据（当天标题、来源等）：`https://w7ll-e.github.io/WallpaperX/today.json`
+- 机制：GitHub Actions 每天北京时间约 05:37（非整点防排队）从队列取下一张覆盖到 `gh-pages` 分支，经 GitHub Pages 直接分发，不走 jsDelivr 的 7 天缓存和分支延迟；一轮 141 张内不重复。
 
 ## 仓库目录结构
 
