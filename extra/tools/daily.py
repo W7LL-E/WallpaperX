@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
-"""每日壁纸队列脚本：
-- 默认模式（主专区）：extra/daily/today.jpg，141 张一轮不重复
-- --mode dark（深色专区）：extra/dark_daily/dark.jpg，只从 group == 'dark' 的图中抽取，独立洗牌队列
+"""每日壁纸队列脚本（各专区独立洗牌队列，一轮内绝不重复）：
+- --mode all    （默认，综合混抽，NASA+SpaceX） -> extra/daily/today.jpg
+- --mode nasa   （NASA 专区）                  -> extra/nasa_daily/nasa.jpg
+- --mode spacex （SpaceX 专区）                -> extra/spacex_daily/spacex.jpg
+- --mode dark   （深色专区）                    -> extra/dark_daily/dark.jpg
 
 幂等：同一天重复运行不会多推进（除非传 --force）。
 """
@@ -13,18 +15,21 @@ import shutil
 import sys
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-mode = "dark" if "--mode" in sys.argv and sys.argv[sys.argv.index("--mode") + 1] == "dark" else "main"
+mode = "all"
+if "--mode" in sys.argv and sys.argv.index("--mode") + 1 < len(sys.argv):
+    m = sys.argv[sys.argv.index("--mode") + 1]
+    if m in ("all", "main", "nasa", "spacex", "dark"):
+        mode = "all" if m == "main" else m
 force = "--force" in sys.argv
 
-if mode == "dark":
-    DAILY_DIR = os.path.join(REPO_ROOT, "extra", "dark_daily")
-    OUT_NAME = "dark"
-    FIXED_URL = "https://w7ll-e.github.io/WallpaperX/dark.jpg"
-else:
+if mode == "all":
     DAILY_DIR = os.path.join(REPO_ROOT, "extra", "daily")
     OUT_NAME = "today"
-    FIXED_URL = "https://w7ll-e.github.io/WallpaperX/today.jpg"
+else:
+    DAILY_DIR = os.path.join(REPO_ROOT, "extra", f"{mode}_daily")
+    OUT_NAME = mode
 
+FIXED_URL = f"https://w7ll-e.github.io/WallpaperX/{OUT_NAME}.jpg"
 STATE_PATH = os.path.join(DAILY_DIR, "state.json")
 TODAY_JSON = os.path.join(DAILY_DIR, f"{OUT_NAME}.json")
 TODAY_JPG = os.path.join(DAILY_DIR, f"{OUT_NAME}.jpg")
@@ -45,27 +50,36 @@ if state.get("last_date") == today and not force:
 with open(os.path.join(REPO_ROOT, "index.json"), encoding="utf-8") as f:
     images = json.load(f)["images"]
 
-if mode == "dark":
-    pool_indices = [i for i, x in enumerate(images) if x.get("group") == "dark"]
-else:
+if mode == "all":
     pool_indices = [i for i, x in enumerate(images) if x.get("group") != "dark"]
+else:
+    pool_indices = [i for i, x in enumerate(images) if x.get("group") == mode]
 
 n = len(pool_indices)
 rng = random.Random()
 queue = state.get("queue") or []
 cursor = state.get("cursor", 0)
 round_no = state.get("round", 1)
+last_idx = state.get("last_index", -1)
+recent = state.get("recent", [])
 
-# 队列缺失、损坏或池子成员变了 -> 重建
-if sorted(queue) != sorted(pool_indices):
-    queue = list(pool_indices)
-    rng.shuffle(queue)
+# 队列缺失/损坏/池子变化 -> 重洗剩余未用图片，避免刚看过的又立刻出现
+if sorted(queue) != sorted(pool_indices) or cursor > len(queue):
+    used = set(queue[:cursor]) if cursor <= len(queue) else set()
+    unused = [i for i in pool_indices if i not in used]
+    if len(unused) < max(5, n // 10):
+        unused = list(pool_indices)
+        round_no += 1
+    rng.shuffle(unused)
+    # 把最近用过的排到最后面
+    avoid = set(recent[-10:]) | {last_idx}
+    front = [i for i in unused if i not in avoid]
+    back = [i for i in unused if i in avoid]
+    queue = front + back
     cursor = 0
-    round_no = 1
 
 # 一轮用完 -> 重新洗牌开始下一轮，避免跨轮首尾相同
 if cursor >= n:
-    last_idx = state.get("last_index", -1)
     queue = list(pool_indices)
     rng.shuffle(queue)
     if queue[0] == last_idx and n > 1:
@@ -79,12 +93,14 @@ src = os.path.join(REPO_ROOT, item["path"])
 shutil.copyfile(src, TODAY_JPG)
 
 new_cursor = cursor + 1
+new_recent = (recent + [idx])[-20:]
 state_out = {
     "last_date": today,
     "last_index": idx,
     "queue": queue,
     "cursor": new_cursor,
     "round": round_no,
+    "recent": new_recent,
 }
 with open(STATE_PATH, "w", encoding="utf-8") as f:
     json.dump(state_out, f, ensure_ascii=False, indent=2)

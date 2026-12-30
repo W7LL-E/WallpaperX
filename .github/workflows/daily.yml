@@ -24,31 +24,26 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Pick today's wallpaper
+      - name: Pick today's wallpapers (all / nasa / spacex / dark)
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
-          python3 extra/tools/daily.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
-          python3 extra/tools/daily.py --mode dark ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+          FORCE_FLAG="${{ github.event.inputs.force == 'true' && '--force' || '' }}"
+          for MODE in all nasa spacex dark; do
+            python3 extra/tools/daily.py --mode "$MODE" $FORCE_FLAG
+          done
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add extra/daily/ extra/dark_daily/
+          git add extra/daily/ extra/nasa_daily/ extra/spacex_daily/ extra/dark_daily/
           if git diff --cached --quiet; then
             echo "No change"
           else
-            git commit -m "daily: $(date -u +%F) wallpaper"
+            git commit -m "daily: $(date -u +%F) wallpapers"
             git push
           fi
-
-      - name: Purge jsDelivr cache
-        run: |
-          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/extra/daily/today.jpg" || true
-          echo
-          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/extra/daily/today.json" || true
-          echo
 
       - name: Publish to GitHub Pages (gh-pages branch)
         run: |
@@ -60,15 +55,12 @@ jobs:
           else
             git read-tree --empty
           fi
-          B1=$(git hash-object -w extra/daily/today.jpg)
-          B2=$(git hash-object -w extra/daily/today.json)
-          B3=$(git hash-object -w extra/dark_daily/dark.jpg)
-          B4=$(git hash-object -w extra/dark_daily/dark.json)
-          git update-index --add --cacheinfo 100644,$B1,today.jpg
-          git update-index --add --cacheinfo 100644,$B2,today.json
-          git update-index --add --cacheinfo 100644,$B3,dark.jpg
-          git update-index --add --cacheinfo 100644,$B4,dark.json
-          git update-index --force-remove probe.txt 2>/dev/null || true
+          for PAIR in "extra/daily/today.jpg:today.jpg" "extra/daily/today.json:today.json" "extra/nasa_daily/nasa.jpg:nasa.jpg" "extra/nasa_daily/nasa.json:nasa.json" "extra/spacex_daily/spacex.jpg:spacex.jpg" "extra/spacex_daily/spacex.json:spacex.json" "extra/dark_daily/dark.jpg:dark.jpg" "extra/dark_daily/dark.json:dark.json"; do
+            SRC="${PAIR%%:*}"
+            DST="${PAIR##*:}"
+            BLOB=$(git hash-object -w "$SRC")
+            git update-index --add --cacheinfo 100644,$BLOB,$DST
+          done
           TREE=$(git write-tree)
           PARENT=$(git rev-parse -q --verify origin/gh-pages || true)
           MSG="daily pages: $(date -u +%F)"
