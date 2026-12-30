@@ -27,13 +27,15 @@ jobs:
       - name: Pick today's wallpaper
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python3 extra/tools/daily.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+        run: |
+          python3 extra/tools/daily.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+          python3 extra/tools/daily.py --mode dark ${{ github.event.inputs.force == 'true' && '--force' || '' }}
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add extra/daily/
+          git add extra/daily/ extra/dark_daily/
           if git diff --cached --quiet; then
             echo "No change"
           else
@@ -60,8 +62,12 @@ jobs:
           fi
           B1=$(git hash-object -w extra/daily/today.jpg)
           B2=$(git hash-object -w extra/daily/today.json)
+          B3=$(git hash-object -w extra/dark_daily/dark.jpg)
+          B4=$(git hash-object -w extra/dark_daily/dark.json)
           git update-index --add --cacheinfo 100644,$B1,today.jpg
           git update-index --add --cacheinfo 100644,$B2,today.json
+          git update-index --add --cacheinfo 100644,$B3,dark.jpg
+          git update-index --add --cacheinfo 100644,$B4,dark.json
           git update-index --force-remove probe.txt 2>/dev/null || true
           TREE=$(git write-tree)
           PARENT=$(git rev-parse -q --verify origin/gh-pages || true)

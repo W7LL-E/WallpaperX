@@ -2,7 +2,7 @@
   "owner": "W7LL-E",
   "repo": "WallpaperX",
   "branch": "main",
-  "count": 141,
+  "count": 188,
   "images": [
     {
       "path": "spacex/01.jpg",
@@ -1272,6 +1272,429 @@
       "width": 1919,
       "height": 1080,
       "sourcePage": "https://images.nasa.gov/details/PIA26350"
+    },
+    {
+      "path": "dark/01.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/01.jpg",
+      "group": "dark",
+      "title": "宇宙悬崖",
+      "width": 1920,
+      "height": 1111,
+      "sourcePage": "https://images.nasa.gov/details/carina_nebula"
+    },
+    {
+      "path": "dark/02.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/02.jpg",
+      "group": "dark",
+      "title": "蓝弧悬月",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/03.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/03.jpg",
+      "group": "dark",
+      "title": "紫云金柱",
+      "width": 2048,
+      "height": 1366,
+      "sourcePage": "https://www.flickr.com/photos/spacex/51493637186/"
+    },
+    {
+      "path": "dark/04.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/04.jpg",
+      "group": "dark",
+      "title": "万家灯火与极光",
+      "width": 1920,
+      "height": 1277,
+      "sourcePage": "https://images.nasa.gov/details/iss029e012564"
+    },
+    {
+      "path": "dark/05.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/05.jpg",
+      "group": "dark",
+      "title": "彩色深空星云",
+      "width": 1920,
+      "height": 1304,
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002076"
+    },
+    {
+      "path": "dark/06.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/06.jpg",
+      "group": "dark",
+      "title": "新月伴飞",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/07.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/07.jpg",
+      "group": "dark",
+      "title": "同心星轨",
+      "width": 1920,
+      "height": 1277,
+      "sourcePage": "https://images.nasa.gov/details/jsc2012e051505_alt"
+    },
+    {
+      "path": "dark/08.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/08.jpg",
+      "group": "dark",
+      "title": "紫霞光弧",
+      "width": 2048,
+      "height": 1363,
+      "sourcePage": "https://www.flickr.com/photos/spacex/16169087563/"
+    },
+    {
+      "path": "dark/09.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/09.jpg",
+      "group": "dark",
+      "title": "飞船掠过新月地球",
+      "width": 2048,
+      "height": 1152,
+      "sourcePage": "https://www.flickr.com/photos/spacex/21236738100/"
+    },
+    {
+      "path": "dark/10.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/10.jpg",
+      "group": "dark",
+      "title": "蔚蓝大地脉络",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/11.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/11.jpg",
+      "group": "dark",
+      "title": "静海光柱倒影",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/KSC-20250115-PH-FMX01_0004"
+    },
+    {
+      "path": "dark/12.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/12.jpg",
+      "group": "dark",
+      "title": "绯红天际线",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/13.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/13.jpg",
+      "group": "dark",
+      "title": "碧色极光涌流",
+      "width": 1920,
+      "height": 1277,
+      "sourcePage": "https://images.nasa.gov/details/iss040e117958"
+    },
+    {
+      "path": "dark/14.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/14.jpg",
+      "group": "dark",
+      "title": "深蓝尾迹",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/40126462231/"
+    },
+    {
+      "path": "dark/15.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/15.jpg",
+      "group": "dark",
+      "title": "星夜地平微光",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/iss073e0982696"
+    },
+    {
+      "path": "dark/16.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/16.jpg",
+      "group": "dark",
+      "title": "舱外极光绿影",
+      "width": 1920,
+      "height": 1277,
+      "sourcePage": "https://images.nasa.gov/details/iss040e025613"
+    },
+    {
+      "path": "dark/17.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/17.jpg",
+      "group": "dark",
+      "title": "蓝调弧光",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/51494563195/"
+    },
+    {
+      "path": "dark/18.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/18.jpg",
+      "group": "dark",
+      "title": "极地绿光",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/19.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/19.jpg",
+      "group": "dark",
+      "title": "靛蓝夜空发射",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/48478269442/"
+    },
+    {
+      "path": "dark/20.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/20.jpg",
+      "group": "dark",
+      "title": "红色跑车与蓝地球",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.flickr.com/photos/spacex/40143096241/"
+    },
+    {
+      "path": "dark/21.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/21.jpg",
+      "group": "dark",
+      "title": "夜色金弧升空",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/KSC-20230314-PH-SPX02_0002"
+    },
+    {
+      "path": "dark/22.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/22.jpg",
+      "group": "dark",
+      "title": "冰川蓝脉",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/23.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/23.jpg",
+      "group": "dark",
+      "title": "木星之环边缘",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/iss072e574663"
+    },
+    {
+      "path": "dark/24.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/24.jpg",
+      "group": "dark",
+      "title": "暗红地平线飞船",
+      "width": 2047,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/20802115234/"
+    },
+    {
+      "path": "dark/25.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/25.jpg",
+      "group": "dark",
+      "title": "星空下的太阳翼",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/iss073e0823276"
+    },
+    {
+      "path": "dark/26.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/26.jpg",
+      "group": "dark",
+      "title": "暗夜金线",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/39556549372/"
+    },
+    {
+      "path": "dark/27.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/27.jpg",
+      "group": "dark",
+      "title": "红霞笼罩地球",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/28.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/28.jpg",
+      "group": "dark",
+      "title": "穹顶舱之窗",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/29.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/29.jpg",
+      "group": "dark",
+      "title": "绯绿极光带",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/iss072e147691"
+    },
+    {
+      "path": "dark/30.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/30.jpg",
+      "group": "dark",
+      "title": "暮色发射塔剪影",
+      "width": 1920,
+      "height": 975,
+      "sourcePage": "https://images.nasa.gov/details/NHQ202005290003"
+    },
+    {
+      "path": "dark/31.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/31.jpg",
+      "group": "dark",
+      "title": "月照蓝弧地平线",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/iss060e002090"
+    },
+    {
+      "path": "dark/32.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/32.jpg",
+      "group": "dark",
+      "title": "圆窗深空",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/33.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/33.jpg",
+      "group": "dark",
+      "title": "穿云夜焰",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/51947052831/"
+    },
+    {
+      "path": "dark/34.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/34.jpg",
+      "group": "dark",
+      "title": "夜射烟波倒影",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/52218750325/"
+    },
+    {
+      "path": "dark/35.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/35.jpg",
+      "group": "dark",
+      "title": "木星彩云曲面",
+      "width": 1919,
+      "height": 1080,
+      "sourcePage": "https://images.nasa.gov/details/PIA26350"
+    },
+    {
+      "path": "dark/36.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/36.jpg",
+      "group": "dark",
+      "title": "大气层流星",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/iss073e0982209"
+    },
+    {
+      "path": "dark/37.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/37.jpg",
+      "group": "dark",
+      "title": "橙火云海",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/39557026242/"
+    },
+    {
+      "path": "dark/38.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/38.jpg",
+      "group": "dark",
+      "title": "太空漫步者",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/39.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/39.jpg",
+      "group": "dark",
+      "title": "柔光大气层",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/iss073e0982783"
+    },
+    {
+      "path": "dark/40.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/40.jpg",
+      "group": "dark",
+      "title": "金色烈焰特写",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/41.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/41.jpg",
+      "group": "dark",
+      "title": "草帽星系",
+      "width": 1920,
+      "height": 1075,
+      "sourcePage": "https://images.nasa.gov/details/PIA15226"
+    },
+    {
+      "path": "dark/42.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/42.jpg",
+      "group": "dark",
+      "title": "深蓝回收剪影",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/52639128423/"
+    },
+    {
+      "path": "dark/43.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/43.jpg",
+      "group": "dark",
+      "title": "暮紫长弧",
+      "width": 1920,
+      "height": 1080,
+      "sourcePage": "https://www.nasa.gov/international-space-station/desktop-and-mobile-wallpapers/"
+    },
+    {
+      "path": "dark/44.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/44.jpg",
+      "group": "dark",
+      "title": "蓝紫夜弧",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/26751237322/"
+    },
+    {
+      "path": "dark/45.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/45.jpg",
+      "group": "dark",
+      "title": "星空下的星舰",
+      "width": 2048,
+      "height": 1269,
+      "sourcePage": "https://www.flickr.com/photos/spacex/48953946911/"
+    },
+    {
+      "path": "dark/46.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/46.jpg",
+      "group": "dark",
+      "title": "金轨铺地",
+      "width": 1920,
+      "height": 1280,
+      "sourcePage": "https://images.nasa.gov/details/54054828189_08b2de91bc_o"
+    },
+    {
+      "path": "dark/47.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/47.jpg",
+      "group": "dark",
+      "title": "乌云金焰",
+      "width": 2048,
+      "height": 1365,
+      "sourcePage": "https://www.flickr.com/photos/spacex/50291306346/"
     }
   ]
 }

@@ -12,18 +12,47 @@ https://w7ll-e.github.io/WallpaperX/today.jpg
 - 元数据（当天标题、来源等）：`https://w7ll-e.github.io/WallpaperX/today.json`
 - 机制：GitHub Actions 每天北京时间约 05:37（非整点防排队）从队列取下一张覆盖到 `gh-pages` 分支，经 GitHub Pages 直接分发，不走 jsDelivr 的 7 天缓存和分支延迟；一轮 141 张内不重复。
 
+## 深色模式专区（47 张精选深色系，独立每日自动换链接）
+
+**固定直链（国内直连，缓存 10 分钟，47 张一轮不重复）：**
+```text
+https://w7ll-e.github.io/WallpaperX/dark.jpg
+```
+
+- 元数据：`https://w7ll-e.github.io/WallpaperX/dark.json`
+- 与上面的主壁纸链接各自独立洗牌抽图，互不影响；图片均选自偏深蓝、极光、暮色、星云暗调风格，无纯黑撒星敷衍图。
+
+### 深色模式专区预览
+
+|  |  |  |  |
+|---|---|---|---|
+| [宇宙悬崖](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/01.jpg)<br><img src="extra/thumbs/dark/01.jpg" width="220"> | [蓝弧悬月](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/02.jpg)<br><img src="extra/thumbs/dark/02.jpg" width="220"> | [紫云金柱](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/03.jpg)<br><img src="extra/thumbs/dark/03.jpg" width="220"> | [万家灯火与极光](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/04.jpg)<br><img src="extra/thumbs/dark/04.jpg" width="220"> |
+| [彩色深空星云](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/05.jpg)<br><img src="extra/thumbs/dark/05.jpg" width="220"> | [新月伴飞](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/06.jpg)<br><img src="extra/thumbs/dark/06.jpg" width="220"> | [同心星轨](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/07.jpg)<br><img src="extra/thumbs/dark/07.jpg" width="220"> | [紫霞光弧](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/08.jpg)<br><img src="extra/thumbs/dark/08.jpg" width="220"> |
+| [飞船掠过新月地球](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/09.jpg)<br><img src="extra/thumbs/dark/09.jpg" width="220"> | [蔚蓝大地脉络](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/10.jpg)<br><img src="extra/thumbs/dark/10.jpg" width="220"> | [静海光柱倒影](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/11.jpg)<br><img src="extra/thumbs/dark/11.jpg" width="220"> | [绯红天际线](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/12.jpg)<br><img src="extra/thumbs/dark/12.jpg" width="220"> |
+| [碧色极光涌流](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/13.jpg)<br><img src="extra/thumbs/dark/13.jpg" width="220"> | [深蓝尾迹](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/14.jpg)<br><img src="extra/thumbs/dark/14.jpg" width="220"> | [星夜地平微光](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/15.jpg)<br><img src="extra/thumbs/dark/15.jpg" width="220"> | [舱外极光绿影](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/16.jpg)<br><img src="extra/thumbs/dark/16.jpg" width="220"> |
+| [蓝调弧光](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/17.jpg)<br><img src="extra/thumbs/dark/17.jpg" width="220"> | [极地绿光](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/18.jpg)<br><img src="extra/thumbs/dark/18.jpg" width="220"> | [靛蓝夜空发射](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/19.jpg)<br><img src="extra/thumbs/dark/19.jpg" width="220"> | [红色跑车与蓝地球](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/20.jpg)<br><img src="extra/thumbs/dark/20.jpg" width="220"> |
+| [夜色金弧升空](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/21.jpg)<br><img src="extra/thumbs/dark/21.jpg" width="220"> | [冰川蓝脉](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/22.jpg)<br><img src="extra/thumbs/dark/22.jpg" width="220"> | [木星之环边缘](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/23.jpg)<br><img src="extra/thumbs/dark/23.jpg" width="220"> | [暗红地平线飞船](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/24.jpg)<br><img src="extra/thumbs/dark/24.jpg" width="220"> |
+| [星空下的太阳翼](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/25.jpg)<br><img src="extra/thumbs/dark/25.jpg" width="220"> | [暗夜金线](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/26.jpg)<br><img src="extra/thumbs/dark/26.jpg" width="220"> | [红霞笼罩地球](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/27.jpg)<br><img src="extra/thumbs/dark/27.jpg" width="220"> | [穹顶舱之窗](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/28.jpg)<br><img src="extra/thumbs/dark/28.jpg" width="220"> |
+| [绯绿极光带](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/29.jpg)<br><img src="extra/thumbs/dark/29.jpg" width="220"> | [暮色发射塔剪影](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/30.jpg)<br><img src="extra/thumbs/dark/30.jpg" width="220"> | [月照蓝弧地平线](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/31.jpg)<br><img src="extra/thumbs/dark/31.jpg" width="220"> | [圆窗深空](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/32.jpg)<br><img src="extra/thumbs/dark/32.jpg" width="220"> |
+| [穿云夜焰](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/33.jpg)<br><img src="extra/thumbs/dark/33.jpg" width="220"> | [夜射烟波倒影](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/34.jpg)<br><img src="extra/thumbs/dark/34.jpg" width="220"> | [木星彩云曲面](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/35.jpg)<br><img src="extra/thumbs/dark/35.jpg" width="220"> | [大气层流星](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/36.jpg)<br><img src="extra/thumbs/dark/36.jpg" width="220"> |
+| [橙火云海](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/37.jpg)<br><img src="extra/thumbs/dark/37.jpg" width="220"> | [太空漫步者](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/38.jpg)<br><img src="extra/thumbs/dark/38.jpg" width="220"> | [柔光大气层](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/39.jpg)<br><img src="extra/thumbs/dark/39.jpg" width="220"> | [金色烈焰特写](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/40.jpg)<br><img src="extra/thumbs/dark/40.jpg" width="220"> |
+| [草帽星系](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/41.jpg)<br><img src="extra/thumbs/dark/41.jpg" width="220"> | [深蓝回收剪影](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/42.jpg)<br><img src="extra/thumbs/dark/42.jpg" width="220"> | [暮紫长弧](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/43.jpg)<br><img src="extra/thumbs/dark/43.jpg" width="220"> | [蓝紫夜弧](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/44.jpg)<br><img src="extra/thumbs/dark/44.jpg" width="220"> |
+| [星空下的星舰](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/45.jpg)<br><img src="extra/thumbs/dark/45.jpg" width="220"> | [金轨铺地](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/46.jpg)<br><img src="extra/thumbs/dark/46.jpg" width="220"> | [乌云金焰](https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/dark/47.jpg)<br><img src="extra/thumbs/dark/47.jpg" width="220"> |   |
+
 ## 仓库目录结构
 
 ```text
 WallpaperX/
+├── dark/            # 深色模式专区 47 张（dark/01.jpg ~ 47.jpg）
 ├── nasa/            # NASA 官方横版摄影 50 张（nasa/01.jpg ~ 50.jpg）
 ├── spacex/          # SpaceX 官方精选 70 张（spacex/01.jpg ~ 70.jpg）
 ├── extra/           # 其余全部收纳在这里
 │   ├── wp/          # NASA 官方 16:9 桌面壁纸 21 张（extra/wp/01.jpg ~ 21.jpg）
-│   ├── daily/       # 每日壁纸（today.jpg / today.json）与队列状态
+│   ├── daily/       # 主每日壁纸队列与状态
+│   ├── dark_daily/  # 深色专区每日壁纸队列与状态
 │   ├── thumbs/      # README 预览缩略图
-│   └── tools/       # 每日换图脚本
-├── index.json       # 全部图片清单（路径、直链、标题、尺寸、来源）
+│   └── tools/       # 每日换图脚本（支持 --mode dark）
+├── index.json       # 全部图片清单（group="dark" 为深色专区）
 └── README.md
 ```
 
