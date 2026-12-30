@@ -4,13 +4,19 @@
 
 ## 每日壁纸（固定链接，每天自动换，141 张一轮不重复）
 
+**链接 A：固定不变（推荐壁纸软件用，客户端缓存仅 5 分钟）**
 ```text
-https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/extra/daily/today.jpg
+https://github.com/W7LL-E/WallpaperX/raw/main/extra/daily/today.jpg
 ```
 
-- 国内备用节点：`gcore.jsdelivr.net` / `testingcf.jsdelivr.net` / `cdn.jsdmirror.com` 替换域名即可
+**链接 B：jsDelivr CDN（国内快，但浏览器会缓存 7 天，手动浏览建议加日期参数 `?d=YYYYMMDD`）**
+```text
+https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/extra/daily/today.jpg?d=20261230
+```
+
+- 国内备用节点：`gcore.jsdelivr.net` / `testingcf.jsdelivr.net` / `cdn.jsdmirror.com` 替换域名即可（同样建议带 `?d=` 参数）
 - 元数据（当天标题、原图直链、来源）：`https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/extra/daily/today.json`
-- 机制：GitHub Actions 每天北京时间 06:00 取下一张覆盖 `today.jpg` 并清理 jsDelivr 缓存；一轮 141 张内不重复。
+- 机制：GitHub Actions 每天北京时间约 05:37（非整点防排队）取下一张覆盖 `today.jpg` 并清理 jsDelivr 缓存；一轮 141 张内不重复。
 
 ## 仓库目录结构
 

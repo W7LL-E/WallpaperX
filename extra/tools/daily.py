@@ -87,8 +87,8 @@ meta = {
     "width": item.get("width"),
     "height": item.get("height"),
     "path": item["path"],
-    "wallpaper": f"{cdn}/@main/extra/daily/today.jpg",
-    "originalUrl": f"{cdn}/@main/{item['path']}",
+    "wallpaper": f"{cdn}@main/extra/daily/today.jpg",
+    "originalUrl": f"{cdn}@main/{item['path']}",
     "sourcePage": item.get("sourcePage", ""),
 }
 with open(TODAY_JSON, "w", encoding="utf-8") as f:
