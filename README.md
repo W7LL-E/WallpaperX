@@ -9,7 +9,7 @@
 https://github.com/W7LL-E/WallpaperX/raw/main/extra/daily/today.jpg
 ```
 
-**链接 B：jsDelivr CDN（国内快，但浏览器会缓存 7 天，手动浏览建议加日期参数 `?d=YYYYMMDD`）**
+**链接 B：jsDelivr CDN（浏览器缓存 7 天且 `@main` 分支解析有数小时延迟，仅适合手动带新日期参数预览，不建议当固定壁纸源）**
 ```text
 https://cdn.jsdelivr.net/gh/W7LL-E/WallpaperX@main/extra/daily/today.jpg?d=20261230
 ```
