@@ -105,7 +105,7 @@ state_out = {
 with open(STATE_PATH, "w", encoding="utf-8") as f:
     json.dump(state_out, f, ensure_ascii=False, indent=2)
 
-cdn = f"https://cdn.jsdelivr.net/gh/{os.environ.get('GITHUB_REPOSITORY', 'W7LL-E/WallpaperX')}"
+cdn = "https://w7ll-e.github.io/WallpaperX"
 meta = {
     "mode": mode,
     "date": today,
@@ -119,7 +119,7 @@ meta = {
     "height": item.get("height"),
     "path": item["path"],
     "wallpaper": FIXED_URL,
-    "originalUrl": f"{cdn}@main/{item['path']}",
+    "originalUrl": f"{cdn}/{item['path']}",
     "sourcePage": item.get("sourcePage", ""),
 }
 with open(TODAY_JSON, "w", encoding="utf-8") as f:
