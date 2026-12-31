@@ -1,16 +1,16 @@
 {
   "mode": "dark",
-  "date": "2026-12-30",
-  "dayIndex": 1,
+  "date": "2026-12-31",
+  "dayIndex": 2,
   "round": 1,
   "cycleSize": 47,
-  "remainingInCycle": 46,
-  "title": "深蓝回收剪影",
+  "remainingInCycle": 45,
+  "title": "彩色深空星云",
   "group": "dark",
-  "width": 2048,
-  "height": 1365,
-  "path": "dark/42.jpg",
+  "width": 1920,
+  "height": 1304,
+  "path": "dark/05.jpg",
   "wallpaper": "https://w7ll-e.github.io/WallpaperX/dark.jpg",
-  "originalUrl": "https://w7ll-e.github.io/WallpaperX/dark/42.jpg",
-  "sourcePage": "https://www.flickr.com/photos/spacex/52639128423/"
+  "originalUrl": "https://w7ll-e.github.io/WallpaperX/dark/05.jpg",
+  "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002076"
 }
