@@ -1,16 +1,16 @@
 {
   "mode": "spacex",
-  "date": "2026-12-30",
-  "dayIndex": 1,
+  "date": "2026-12-31",
+  "dayIndex": 2,
   "round": 1,
   "cycleSize": 104,
-  "remainingInCycle": 103,
-  "title": "海面金弧长曝",
+  "remainingInCycle": 102,
+  "title": "暮光高塔火箭",
   "group": "spacex",
   "width": 2048,
   "height": 1365,
-  "path": "spacex/91.jpg",
+  "path": "spacex/57.jpg",
   "wallpaper": "https://w7ll-e.github.io/WallpaperX/spacex.jpg",
-  "originalUrl": "https://w7ll-e.github.io/WallpaperX/spacex/91.jpg",
-  "sourcePage": "https://www.flickr.com/photos/spacex/50199448011/"
+  "originalUrl": "https://w7ll-e.github.io/WallpaperX/spacex/57.jpg",
+  "sourcePage": "https://www.flickr.com/photos/spacex/31450834974/"
 }
