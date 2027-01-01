@@ -1,16 +1,16 @@
 {
   "mode": "nasa",
-  "date": "2026-12-31",
-  "dayIndex": 2,
+  "date": "2027-01-01",
+  "dayIndex": 3,
   "round": 1,
   "cycleSize": 83,
-  "remainingInCycle": 81,
-  "title": "碧空蓝弧极光",
+  "remainingInCycle": 80,
+  "title": "木星云带巨影",
   "group": "nasa",
   "width": 2560,
-  "height": 1704,
-  "path": "nasa/83.jpg",
+  "height": 1441,
+  "path": "nasa/88.jpg",
   "wallpaper": "https://w7ll-e.github.io/WallpaperX/nasa.jpg",
-  "originalUrl": "https://w7ll-e.github.io/WallpaperX/nasa/83.jpg",
-  "sourcePage": "https://images.nasa.gov/details/iss042e037847"
+  "originalUrl": "https://w7ll-e.github.io/WallpaperX/nasa/88.jpg",
+  "sourcePage": "https://images.nasa.gov/details/PIA25015"
 }

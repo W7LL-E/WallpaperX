@@ -1,16 +1,16 @@
 {
   "mode": "dark",
-  "date": "2026-12-31",
-  "dayIndex": 2,
+  "date": "2027-01-01",
+  "dayIndex": 3,
   "round": 1,
   "cycleSize": 47,
-  "remainingInCycle": 45,
-  "title": "彩色深空星云",
+  "remainingInCycle": 44,
+  "title": "草帽星系",
   "group": "dark",
   "width": 1920,
-  "height": 1304,
-  "path": "dark/05.jpg",
+  "height": 1075,
+  "path": "dark/41.jpg",
   "wallpaper": "https://w7ll-e.github.io/WallpaperX/dark.jpg",
-  "originalUrl": "https://w7ll-e.github.io/WallpaperX/dark/05.jpg",
-  "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002076"
+  "originalUrl": "https://w7ll-e.github.io/WallpaperX/dark/41.jpg",
+  "sourcePage": "https://images.nasa.gov/details/PIA15226"
 }
